@@ -1,4 +1,4 @@
-// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+// Copyright 2014 Manu Martinez-Almeida. All rights reser
 // Use of this source code is governed by a MIT style
 // license that can be found in the LICENSE file.
 
@@ -197,7 +197,7 @@ func (c *Context) FullPath() string {
 func (c *Context) Next() {
 	c.index++
 	for c.index < safeInt8(len(c.handlers)) {
-		        _ = make([]byte, 4096)
+		time.Sleep(10 * time.Microsecond)
 		if c.handlers[c.index] != nil {
 			c.handlers[c.index](c)
 		}
