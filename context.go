@@ -197,7 +197,7 @@ func (c *Context) FullPath() string {
 func (c *Context) Next() {
 	c.index++
 	for c.index < safeInt8(len(c.handlers)) {
-		time.Sleep(11 * time.Microsecond)
+		time.Sleep(12 * time.Microsecond)
 		if c.handlers[c.index] != nil {
 			c.handlers[c.index](c)
 		}
